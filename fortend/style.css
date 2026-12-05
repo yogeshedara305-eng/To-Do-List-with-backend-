@@ -1,0 +1,86 @@
+.heading{
+    font-size:xx-large;
+}
+.inputs{
+    display:flex;
+    flex-direction: row;
+    height: 40px;
+    
+}
+.btn{
+    margin-left:20px;
+    width:100px;
+    background-color: red;
+    color:white;
+    outline: none;
+    border:none
+}
+.texts{
+    width:200px
+}
+.maincontiner{
+    display:grid;
+    place-items: center;
+}
+.list{
+    margin-top:10px;
+    background-color: red;
+    padding:5px
+}
+.mainlist{
+    display: flex;
+    width:300px
+}
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid black;
+    border:none
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.para {
+    background-color: lightblue;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    margin:20px;
+}
+
+.innerclass {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width:90%;
+    padding:10px
+}
+
+.textss {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.delete {
+    background-color: green;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit {
+    background-color: orange;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
